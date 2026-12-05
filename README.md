@@ -7,7 +7,9 @@ Norte is a fictional brand. This project shows how I build a design system: toke
 tokens, Storybook as a product people want to open, and releases a team can trust. It's based on a real design system
 I proposed at a company I work with, rebuilt from scratch with its own brand so it can be public.
 
-> **Status: in progress.** The tooling and the foundations are in place; the components come next.
+> **Status: active.** The foundations, the components (the ones built for AI agents included: streaming text, tool
+> calls, approval requests, reasoning, run status) and two full-page examples are in place. Next is polish: a pass over
+> every component for accessibility, interaction details and refactors.
 
 ## Stack
 
